@@ -91,7 +91,7 @@ No start fee. Set a maximum cost per run in the Apify console, or use `maxAdsPer
 
 **A name matched the wrong company.** Names can match several advertisers. The Actor picks the one with the most ads whose name contains every word you typed. For an exact match, use the advertiser ID (`AR...`, it is in the advertiser page link) or the domain.
 
-**Is it legal?** The Actor reads only the public Transparency Center that Google publishes for anyone. You are responsible for how you use the data.
+**Is it legal?** Web scraping is legal if you are extracting publicly available data. The Actor reads only the public Transparency Center that Google publishes for anyone. You are responsible for how you use the data.
 
 ## Call it by API
 
